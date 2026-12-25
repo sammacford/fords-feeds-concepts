@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer — Fords Feeds</title>
+<meta name="description" content="Volunteer with Fords Feeds: set up, serve, share the meal and clean up, one Friday a week in Houston.">
+<style>
+:root{--red:#B93A2B;--green:#1F4D2E;--gold:#F2A93B;--cream:#FFEDD6;--paper:#FFFBF5;--ink:#2A1F1A;--line:#E7D9C6;--muted:#6B5B4A}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;padding-bottom:64px}
+a{color:var(--green)}
+h1{font-size:38px;line-height:1.12;margin:0 0 12px;letter-spacing:.01em}
+h2{font-size:30px;line-height:1.15;margin:0 0 10px;letter-spacing:.01em;color:var(--green)}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 14px}
+section{padding:48px 20px;scroll-margin-top:96px}
+section:nth-of-type(even){background:var(--paper)}
+.wrap{max-width:860px;margin:0 auto}
+.notice{background:var(--gold);color:#241A12;text-align:center;padding:12px 16px;font-weight:700}
+.topbar{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:10px 14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:22px}
+.logo small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tel{margin-left:auto;background:var(--gold);color:#241A12;padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap}
+.es{background:transparent;border:2px solid var(--green);color:var(--green);border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer;font:inherit}
+.hero{background:var(--red);color:#fff;padding:56px 20px}
+.hero h1{color:#fff;font-size:44px}
+.hero .kicker{letter-spacing:.12em;text-transform:uppercase;font-weight:800;font-size:13px;color:var(--gold)}
+.hero p.lede{font-size:19px}
+.btn{display:inline-block;background:var(--gold);color:#241A12;padding:14px 22px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font:inherit}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+.btn.green{background:var(--green);color:#fff}
+.btn.block{width:100%;text-align:center}
+.card{background:#fff;border:2px solid var(--line);border-radius:16px;padding:22px;margin-bottom:14px}
+.grid{display:grid;gap:14px}
+@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}}
+.row{display:flex;gap:12px;align-items:baseline;padding:14px 2px;border-bottom:1px solid var(--line)}
+.row time{font-weight:800;white-space:nowrap}
+.row b{color:var(--red)}
+.pill{display:inline-block;background:var(--gold);color:#241A12;border-radius:999px;padding:4px 12px;font-weight:800;font-size:13px}
+.field{margin-bottom:12px}
+label{display:block;font-weight:700;margin-bottom:4px}
+input,select,textarea{width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:12px;font:inherit;background:#fff}
+.note{border:2px dashed var(--green);border-radius:12px;padding:14px;background:#fff;margin-top:14px}
+.ok{color:var(--green);font-weight:800}
+.cap{font-size:13px;color:var(--muted);margin-top:8px}
+figure{margin:0 0 14px}
+figure img{width:100%;height:auto;border-radius:16px;display:block}
+.ceo{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap}
+.ceo img{width:170px;height:auto;border-radius:16px;flex:none}
+details{border:2px solid var(--line);border-radius:14px;padding:16px;margin-bottom:10px;background:#fff}
+summary{font-weight:800;font-size:16px;cursor:pointer}
+details p{margin:10px 0 0}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:var(--paper);border-top:2px solid var(--line);padding:10px 8px calc(10px + env(safe-area-inset-bottom))}
+.bottomnav a{flex:1;text-align:center;text-decoration:none;color:var(--ink);font-weight:700;padding:8px 4px;border-radius:12px;font-size:14px}
+.bottomnav a.call{background:var(--gold);color:#241A12}
+footer{padding:24px 20px 16px;color:var(--muted);font-size:14px}
+footer a{color:var(--green)}
+.demo{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="notice" data-en="Notice: our first meal is Friday, April 2, 2027. Any change will be posted here first." data-es="Aviso: nuestra primera comida es el viernes, 2 de abril de 2027. Cualquier cambio se publicará aquí primero.">Notice: our first meal is Friday, April 2, 2027. Any change will be posted here first.</div>
+<header class="topbar">
+<a class="logo" href="index.html"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#F2A93B"/><path d="M14 30c2 4 6 6 10 6s8-2 10-6" fill="none" stroke="#B93A2B" stroke-width="3" stroke-linecap="round"/><path d="M24 13c-2-3-7-2-7 2 0 3 4 5 7 8 3-3 7-5 7-8 0-4-5-5-7-2z" fill="#B93A2B"/></svg><span>Fords Feeds<small data-en="A Texas nonprofit" data-es="Una organización sin fines de lucro de Texas">A Texas nonprofit</small></span></a>
+<a class="tel" href="tel:+17132014040">(713) 201-4040</a>
+<button class="es" id="langBtn" type="button">Español</button>
+</header>
+<main>
+<section class="hero">
+<p class="kicker" data-en="One Friday · One meal · One table" data-es="Un viernes · Una comida · Una mesa">One Friday · One meal · One table</p>
+<h1 data-en="Volunteer on a Friday" data-es="Sea voluntario un viernes">Volunteer on a Friday</h1>
+<p class="lede" data-en="Volunteers make the meal happen. No experience needed — just show up ready to help." data-es="Los voluntarios hacen posible la comida. No se necesita experiencia — solo venga listo para ayudar.">Volunteers make the meal happen. No experience needed — just show up ready to help.</p>
+</section>
+<section id="shift">
+<div class="wrap">
+<h2 data-en="What a shift involves" data-es="En qué consiste un turno">What a shift involves</h2>
+<div class="grid c2">
+<div class="card"><h3 data-en="1. Set up" data-es="1. Preparar">1. Set up</h3><p data-en="Tables, chairs, plates and drinks — ready before the meal." data-es="Mesas, sillas, platos y bebidas — listos antes de la comida.">Tables, chairs, plates and drinks — ready before the meal.</p></div>
+<div class="card"><h3 data-en="2. Serve" data-es="2. Servir">2. Serve</h3><p data-en="Serve plates with a smile. Everyone eats together." data-es="Sirva platos con una sonrisa. Todas las personas comen juntas.">Serve plates with a smile. Everyone eats together.</p></div>
+<div class="card"><h3 data-en="3. Share the meal" data-es="3. Compartir la comida">3. Share the meal</h3><p data-en="Sit, eat and talk with neighbors." data-es="Siéntese, coma y converse con los vecinos.">Sit, eat and talk with neighbors.</p></div>
+<div class="card"><h3 data-en="4. Clean up" data-es="4. Limpiar">4. Clean up</h3><p data-en="Pack up, wipe down, leave the room tidy." data-es="Guarde, limpie y deje el salón ordenado.">Pack up, wipe down, leave the room tidy.</p></div>
+</div>
+<p data-en="Come as you are. A serving time has not been set yet — it will be shared with volunteers as each week approaches." data-es="Venga como es. Todavía no se ha fijado la hora de servicio — se compartirá con los voluntarios cuando se acerque cada semana.">Come as you are. A serving time has not been set yet — it will be shared with volunteers as each week approaches.</p>
+</div>
+</section>
+<section id="signup">
+<div class="wrap">
+<h2 data-en="Sign up for a Friday" data-es="Regístrese para un viernes">Sign up for a Friday</h2>
+<p data-en="Pick a Friday and leave your name and mobile number." data-es="Elija un viernes y deje su nombre y su número de móvil.">Pick a Friday and leave your name and mobile number.</p>
+<form id="volForm">
+<div class="field"><label for="vname" data-en="Name" data-es="Nombre">Name</label><input id="vname" name="name" type="text" autocomplete="name"></div>
+<div class="field"><label for="vmobile" data-en="Mobile number" data-es="Número de móvil">Mobile number</label><input id="vmobile" name="mobile" type="tel" autocomplete="tel"></div>
+<div class="field"><label for="vday" data-en="Which Friday?" data-es="¿Qué viernes?">Which Friday?</label><select id="vday" name="day">
+<option value="Fri Apr 2 — North Houston" data-en="Fri Apr 2 — North Houston (first meal)" data-es="vie 2 abr — Norte de Houston (primera comida)">Fri Apr 2 — North Houston (first meal)</option>
+<option value="Fri Apr 9 — South Houston" data-en="Fri Apr 9 — South Houston" data-es="vie 9 abr — Sur de Houston">Fri Apr 9 — South Houston</option>
+<option value="Fri Apr 16 — East Houston" data-en="Fri Apr 16 — East Houston" data-es="vie 16 abr — Este de Houston">Fri Apr 16 — East Houston</option>
+<option value="Fri Apr 23 — West Houston" data-en="Fri Apr 23 — West Houston" data-es="vie 23 abr — Oeste de Houston">Fri Apr 23 — West Houston</option>
+</select></div>
+<button class="btn green" type="submit" data-en="Sign me up" data-es="Regístrese">Sign me up</button>
+</form>
+<div class="note" id="volNote" hidden></div>
+<p data-en="Questions? Call or text (713) 201-4040." data-es="¿Preguntas? Llámenos o escríbanos al (713) 201-4040.">Questions? Call or text (713) 201-4040.</p>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<p data-en="Fords Feeds — a Texas nonprofit. One full meal a week, across Houston." data-es="Fords Feeds — una organización sin fines de lucro de Texas. Una comida completa a la semana, en todo Houston.">Fords Feeds — a Texas nonprofit. One full meal a week, across Houston.</p>
+<p data-en="Sam Mac Ford and Cherie Ford serve the meal themselves. Questions? Call or text (713) 201-4040." data-es="Sam Mac Ford y Cherie Ford sirven la comida ellos mismos. ¿Preguntas? Llámenos o escríbanos al (713) 201-4040.">Sam Mac Ford and Cherie Ford serve the meal themselves. Questions? Call or text (713) 201-4040.</p>
+<p data-en="Photos: stock images from Pexels. The people in the photos are not Sam or Cherie, and the photos are not from a Fords Feeds meal." data-es="Fotos: imágenes de archivo de Pexels. Las personas en las fotos no son Sam ni Cherie, y las fotos no son de una comida de Fords Feeds.">Photos: stock images from Pexels. The people in the photos are not Sam or Cherie, and the photos are not from a Fords Feeds meal.</p>
+<p>© 2026 Fords Feeds</p>
+</div></footer>
+<nav class="bottomnav" aria-label="Bottom navigation">
+<a href="index.html" data-en="Home" data-es="Inicio">Home</a>
+<a href="schedule.html" data-en="Schedule" data-es="Calendario">Schedule</a>
+<a href="volunteer.html" data-en="Volunteer" data-es="Voluntario">Volunteer</a>
+<a class="call" href="tel:+17132014040" data-en="Call or text" data-es="Llamar o escribir">Call or text</a>
+</nav>
+<script>
+var es=false;
+function setLang(l){es=(l==='es');document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=es?el.dataset.es:el.dataset.en});document.getElementById('langBtn').textContent=es?'English':'Español';document.documentElement.lang=es?'es':'en';}
+document.getElementById('langBtn').addEventListener('click',function(){setLang(es?'en':'es')});
+var vf=document.getElementById('volForm');
+if(vf){vf.addEventListener('submit',function(ev){ev.preventDefault();var n=document.getElementById('volNote');var nm=document.getElementById('vname').value.trim();var mo=document.getElementById('vmobile').value.trim();var day=document.getElementById('vday').value;if(!nm||!mo){n.hidden=false;n.innerHTML=es?'Añada su nombre y su número de móvil para poder comunicarnos con usted.':'Add your name and mobile number so we can reach you.';return;}n.hidden=false;n.innerHTML='<span class="ok">✓ '+(es?'Gracias':'Thank you')+(nm?', '+nm:'')+'.</span> '+(es?'Esto es una demostración — no se envió nada y nadie le llamará ni le escribirá. En el sitio real, estaría registrado para el '+day+'.':'This is a demo — nothing was sent, and no one will call or text. On the real site, you would be signed up for '+day+'.');});}
+</script>
+</body>
+</html>
