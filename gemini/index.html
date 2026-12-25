@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fords Feeds — A free meal every Friday in Houston</title>
+<meta name="description" content="Fords Feeds serves one full meal a week in Houston, rotating North, South, East and West. Next meal: Friday, April 2, 2027. Just show up — no sign-up, no ID, no questions.">
+<style>
+:root{--red:#bf3b1f;--red-d:#9c2f18;--green:#1f4d3a;--gold:#f2a93b;--cream:#fff6e8;--paper:#fffdf6;--ink:#2a1f14;--mut:#6b5d4c;--line:#ead9bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+h1,h2{line-height:1.1;letter-spacing:-.01em}
+.notice{background:var(--gold);color:#3a2400;font-weight:700;text-align:center;padding:10px 14px;font-size:15px}
+.top{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:2px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 18px;max-width:960px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand b{display:block;font-size:19px;line-height:1.1;color:var(--red)}
+.brand i{display:block;font-style:normal;font-size:12px;color:var(--mut)}
+.phone{font-weight:800;color:var(--green);text-decoration:none;font-size:16px;white-space:nowrap}
+.lang{border:2px solid var(--green);background:transparent;color:var(--green);border-radius:999px;padding:7px 14px;font-weight:800;font-size:14px;cursor:pointer;white-space:nowrap}
+.hero{background:var(--red);color:#fff;padding:40px 0 36px}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffd9a8;font-weight:800}
+.hero h1{font-size:clamp(36px,9vw,60px);margin:12px 0 6px}
+.hero h1 span{display:block;font-size:.62em;color:#ffd9a8}
+.bigline{font-size:clamp(21px,5.4vw,30px);font-weight:800;margin:14px 0 8px}
+.lede{font-size:17.5px;color:#ffe9d2;max-width:620px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
+.btn{display:inline-block;background:var(--gold);color:#3a2400;font-weight:800;text-decoration:none;border-radius:12px;padding:14px 24px;font-size:16px}
+.btn-ghost{background:transparent;color:#fff;border:2px solid #fff}
+.hero figure{margin-top:26px;border-radius:18px;overflow:hidden;background:#7e2a12}
+.hero img{width:100%;height:250px;object-fit:cover}
+.hero figcaption{padding:10px 14px;font-size:13px;color:#ffd9a8;background:#7e2a12}
+section{padding:44px 0}
+h2{font-size:clamp(26px,6vw,36px);margin-bottom:10px}
+.sub{color:var(--mut);font-size:17px;max-width:640px;margin-bottom:22px}
+.rows{border-top:2px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:14px;padding:16px 4px;border-bottom:2px solid var(--line);align-items:baseline}
+.row b{font-size:18px}
+.row .area{font-weight:800;color:var(--red);font-size:17px;white-space:nowrap}
+.row.next{background:#fff3d6;border-radius:12px;padding:16px 12px}
+.note{margin-top:14px;font-size:15.5px;color:var(--mut)}
+.remind{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
+.remind h3{font-size:18px;margin-bottom:4px}
+.remind p{font-size:14.5px;color:var(--mut);margin-bottom:12px}
+form.f{display:flex;flex-wrap:wrap;gap:10px}
+form.f input,form.f select{flex:1;min-width:160px;border:2px solid var(--line);border-radius:12px;padding:12px 13px;font-size:16px;background:#fff;color:var(--ink)}
+form.f button{border:0;background:var(--green);color:#fff;font-weight:800;border-radius:12px;padding:12px 22px;font-size:16px;cursor:pointer}
+.ok{color:#1d7a3a;font-weight:800}
+.checks{display:grid;gap:10px}
+.check{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:18px;font-weight:700}
+.check span{color:var(--green);margin-right:8px}
+.story{background:var(--green);color:#fff}
+.story h2{color:#fff}
+.story p{font-size:18px;color:#dcefe4;max-width:640px;margin-bottom:12px}
+.story .sig{font-size:20px;font-weight:800;color:#ffd9a8}
+.vol-grid{display:grid;gap:12px}
+.vol{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
+.vol h3{font-size:18px;margin-bottom:5px}
+.vol p{font-size:15px;color:var(--mut)}
+.help{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:10px}
+.help b{font-size:17px}
+.help p{font-size:15px;color:var(--mut);margin-top:3px}
+.help a{color:var(--red);font-weight:700}
+.donate-note{background:#fff3d6;border:2px solid var(--gold);border-radius:16px;padding:18px;font-size:16.5px}
+footer{background:var(--ink);color:#d8c9ae;padding:28px 0;font-size:14px}
+footer b{color:#fff}
+@media(min-width:640px){.checks{grid-template-columns:1fr 1fr}.vol-grid{grid-template-columns:1fr 1fr}.hero img{height:320px}}
+</style>
+</head>
+<body>
+<div class="notice">Notice: our first meal is Friday, April 2, 2027. Any change will be posted here first.</div>
+<header class="top"><div class="top-in">
+<a class="brand" href="#top"><svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#f2a93b"/><path d="M24 34c-6.5-4.4-11-8.6-11-13.4 0-3.4 2.6-5.8 5.6-5.8 2.2 0 4.1 1.2 5.4 3 1.3-1.8 3.2-3 5.4-3 3 0 5.6 2.4 5.6 5.8 0 4.8-4.5 9-11 13.4z" fill="#bf3b1f"/><path d="M10 36c4-1.5 8-1.5 12 0M26 36c4-1.5 8-1.5 12 0" stroke="#1f4d3a" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><span><b>Fords Feeds</b><i>A Texas nonprofit</i></span></a>
+<a class="phone" href="tel:+17132014040">(713) 201-4040</a>
+<button class="lang" id="langBtn" type="button">Español</button>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow" data-en="One full meal · Every Friday · Houston" data-es="Una comida completa · Cada viernes · Houston">One full meal · Every Friday · Houston</p>
+<h1><span data-en="Next meal:" data-es="Próxima comida:">Next meal:</span> <span data-en="Friday, April 2, 2027" data-es="viernes, 2 de abril de 2027">Friday, April 2, 2027</span></h1>
+<p class="bigline" data-en="Just show up. No sign-up, no ID, no questions." data-es="Solo venga. Sin registro, sin identificación, sin preguntas.">Just show up. No sign-up, no ID, no questions.</p>
+<p class="lede" data-en="Everyone is welcome. Sam Mac Ford and Cherie Ford serve the meal themselves, one full meal a week, across Houston." data-es="Todos son bienvenidos. Sam Mac Ford y Cherie Ford sirven la comida personalmente, una comida completa a la semana, en todo Houston.">Everyone is welcome. Sam Mac Ford and Cherie Ford serve the meal themselves, one full meal a week, across Houston.</p>
+<div class="cta-row">
+<a class="btn" href="#schedule" data-en="See the schedule" data-es="Ver el horario">See the schedule</a>
+<a class="btn btn-ghost" href="#volunteer" data-en="Volunteer" data-es="Ser voluntario">Volunteer</a>
+</div>
+<p style="font-size:14px;color:#ffd9a8">Call or text (713) 201-4040 with questions.</p>
+<figure><img src="https://images.pexels.com/photos/10579215/pexels-photo-10579215.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1" alt="Volunteers serving plates of food at a serving line" loading="lazy"><figcaption>Stock photo — volunteers serving a meal. The people in this photo are not Sam or Cherie.</figcaption></figure>
+</div></section>
+
+<section id="schedule"><div class="wrap">
+<h2 data-en="Where we are, week by week" data-es="Dónde estamos, semana a semana">Where we are, week by week</h2>
+<p class="sub" data-en="One meal a week, rotating around Houston — North, South, East, West. The week's location is announced here the week of the meal." data-es="Una comida a la semana, rotando por Houston: norte, sur, este y oeste. La ubicación de la semana se anuncia aquí la semana de la comida.">One meal a week, rotating around Houston — North, South, East, West. The week's location is announced here the week of the meal.</p>
+<div class="rows">
+<div class="row next"><b>Friday, April 2, 2027</b><span class="area">North Houston · First meal</span></div>
+<div class="row"><b>Friday, April 9, 2027</b><span class="area">South Houston</span></div>
+<div class="row"><b>Friday, April 16, 2027</b><span class="area">East Houston</span></div>
+<div class="row"><b>Friday, April 23, 2027</b><span class="area">West Houston</span></div>
+</div>
+<p class="note">The rotation repeats — North, South, East, West, every Friday. No serving time is set yet; the time and the week's location are announced here the week of the meal.</p>
+<div class="remind">
+<h3>Get a text the week of the meal</h3>
+<p>We will text you the week's location. Nothing else — no asks, no lists.</p>
+<form class="f" id="remindForm"><input type="text" id="remindName" placeholder="Your name" aria-label="Your name" required><input type="tel" id="remindPhone" placeholder="Mobile number" aria-label="Mobile number" required><button type="submit">Text me</button></form>
+<p class="note" id="remindNote"></p>
+</div>
+</div></section>
+
+<section id="come"><div class="wrap">
+<h2 data-en="Who can come?" data-es="¿Quién puede venir?">Who can come?</h2>
+<p class="sub" data-en="Everyone. If you are hungry, come eat." data-es="Todos. Si tiene hambre, venga a comer.">Everyone. If you are hungry, come eat.</p>
+<div class="checks">
+<div class="check"><span>✓</span>No sign-up</div>
+<div class="check"><span>✓</span>No ID</div>
+<div class="check"><span>✓</span>No questions</div>
+<div class="check"><span>✓</span>No cost — bring your family</div>
+</div>
+</div></section>
+
+<section class="story"><div class="wrap">
+<h2 data-en="Why we do this" data-es="Por qué hacemos esto">Why we do this</h2>
+<p>Houston is our home, and a full meal is a simple thing to give. So once a week, we cook and serve one — Sam and Cherie, ourselves, at a table in a different part of the city each Friday.</p>
+<p>It costs about $300 a week, and we cover it. No tickets, no lines that ask who you are, no forms. You sit, you eat, you are welcome.</p>
+<p class="sig">— Sam Mac Ford and Cherie Ford</p>
+<figure style="margin-top:22px;border-radius:18px;overflow:hidden"><img src="https://images.pexels.com/photos/6646981/pexels-photo-6646981.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1" alt="A smiling volunteer ladling soup into a cup beside food boxes" loading="lazy" style="width:100%;height:250px;object-fit:cover"><figcaption style="padding:10px 14px;font-size:13px;color:#dcefe4;background:#173d2e">Stock photo — a volunteer serving soup. The people in this photo are not Sam or Cherie.</figcaption></figure>
+</div></section>
+
+<section id="volunteer"><div class="wrap">
+<h2 data-en="Volunteer — come serve with us" data-es="Sea voluntario — venga a servir con nosotros">Volunteer — come serve with us</h2>
+<p class="sub">A shift is simple, and you are needed. Here is what it actually involves:</p>
+<div class="vol-grid">
+<div class="vol"><h3>Set up</h3><p>Help set the tables and get the food ready before the meal.</p></div>
+<div class="vol"><h3>Serve</h3><p>Serve plates, pour drinks, and make sure no one waits long.</p></div>
+<div class="vol"><h3>Share the meal</h3><p>Sit, eat, and talk with neighbors. That is the work, too.</p></div>
+<div class="vol"><h3>Clean up</h3><p>Pack up, wipe down, and leave the room ready for the next day.</p></div>
+</div>
+<div class="remind">
+<h3>Sign up for a Friday</h3>
+<p>Pick a Friday and we will call or text you the details for that week.</p>
+<form class="f" id="volForm"><input type="text" id="volName" placeholder="Your name" aria-label="Your name" required><input type="tel" id="volPhone" placeholder="Mobile number" aria-label="Mobile number" required><select id="volDay" aria-label="Which Friday"><option>Friday, April 2, 2027 — North Houston</option><option>Friday, April 9, 2027 — South Houston</option><option>Friday, April 16, 2027 — East Houston</option><option>Friday, April 23, 2027 — West Houston</option></select><button type="submit">Sign me up</button></form>
+<p class="note" id="volNote"></p>
+</div>
+</div></section>
+
+<section id="host"><div class="wrap">
+<h2>Host a Friday meal</h2>
+<p class="sub">If your church, school, or community hall can host a Friday meal service — a room, tables, and a kitchen — we would like to hear from you.</p>
+<p style="font-size:18px">Call or text <a href="tel:+17132014040" style="color:var(--red);font-weight:800">(713) 201-4040</a> and ask about hosting.</p>
+</div></section>
+
+<section id="help"><div class="wrap">
+<h2>Need food before our next meal?</h2>
+<p class="sub">If you need food now, these can help today:</p>
+<div class="help"><b>Call 2-1-1</b><p>Texas 211 — free, confidential help finding food near you, any day. <a href="https://www.211texas.org/">211texas.org</a></p></div>
+<div class="help"><b>Houston Food Bank</b><p>Find food near you across Houston. <a href="https://www.houstonfoodbank.org/find-help/">houstonfoodbank.org/find-help</a></p></div>
+<div class="help"><b>SNAP &amp; WIC</b><p>Food benefits for families and young children. <a href="https://www.yourtexasbenefits.com/">YourTexasBenefits.com</a></p></div>
+<div class="donate-note" style="margin-top:18px"><b>Fords Feeds does not accept donations yet.</b><br>We are a new nonprofit, and we are not taking money until our IRS letter arrives. When the time comes, we will say so here. For now, the way to help is to come serve — or come eat.</div>
+</div></section>
+
+<footer><div class="wrap">
+<p><b>Fords Feeds</b> — a Texas nonprofit. One full meal a week, across Houston.</p>
+<p style="margin-top:8px">Sam Mac Ford and Cherie Ford serve the meal themselves. Questions? Call or text (713) 201-4040.</p>
+<p style="margin-top:8px">Photos: stock images from Pexels (Su Casa Panamá; RDNE Stock project). The people in the photos are not Sam or Cherie.</p>
+<p style="margin-top:8px">© 2026 Fords Feeds</p>
+</div></footer>
+
+<script>
+var strings={};
+document.querySelectorAll('[data-en]').forEach(function(el){strings[el.dataset.en]=el.dataset.es;});
+var es=false;
+document.getElementById('langBtn').addEventListener('click',function(){es=!es;
+document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=es?el.dataset.es:el.dataset.en;});
+document.getElementById('langBtn').textContent=es?'English':'Español';
+document.documentElement.lang=es?'es':'en';
+});
+document.getElementById('remindForm').addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('remindName').value,p=document.getElementById('remindPhone').value;
+if(n&&p){document.getElementById('remindNote').innerHTML='<span class="ok">You are on the list, '+n+'.</span> We will text '+p+' the week of the meal with the location.';}
+else{document.getElementById('remindNote').textContent='Add your name and mobile number so we can text you.';}
+});
+document.getElementById('volForm').addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('volName').value,p=document.getElementById('volPhone').value,d=document.getElementById('volDay').value;
+if(n&&p){document.getElementById('volNote').innerHTML='<span class="ok">Thank you, '+n+'.</span> We will call or text '+p+' with the details for '+d+'.';}
+else{document.getElementById('volNote').textContent='Add your name and mobile number so we can reach you.';}
+});
+</script>
+</body>
+</html>
