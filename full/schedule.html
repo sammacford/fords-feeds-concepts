@@ -57,7 +57,7 @@ details p{margin:10px 0 0}
 footer{padding:24px 20px 16px;color:var(--muted);font-size:14px}
 footer a{color:var(--green)}
 .demo{font-size:13px;color:var(--muted)}
-</style>
+.hero.short{padding:28px 20px}.hero.short h1{font-size:32px}</style>
 </head>
 <body>
 <div class="notice" data-en="Notice: our first meal is Friday, April 2, 2027. Any change will be posted here first." data-es="Aviso: nuestra primera comida es el viernes, 2 de abril de 2027. Cualquier cambio se publicará aquí primero.">Notice: our first meal is Friday, April 2, 2027. Any change will be posted here first.</div>
@@ -67,7 +67,7 @@ footer a{color:var(--green)}
 <button class="es" id="langBtn" type="button">Español</button>
 </header>
 <main>
-<section class="hero">
+<section class="hero short">
 <p class="kicker" data-en="One full meal · Every Friday · Houston" data-es="Una comida completa · Todos los viernes · Houston">One full meal · Every Friday · Houston</p>
 <h1 data-en="Meal schedule" data-es="Calendario de comidas">Meal schedule</h1>
 <p class="lede" data-en="One full meal a week, rotating across Houston. Just show up — no sign-up, no ID, no questions." data-es="Una comida completa a la semana, rotando por Houston. Solo venga — sin registro, sin identificación, sin preguntas.">One full meal a week, rotating across Houston. Just show up — no sign-up, no ID, no questions.</p>
@@ -85,14 +85,14 @@ footer a{color:var(--green)}
 <div class="wrap">
 <h2 data-en="The rotation" data-es="La rotación">The rotation</h2>
 <p data-en="One meal a week, North, South, East, West — then it repeats." data-es="Una comida a la semana, norte, sur, este, oeste — y luego se repite.">One meal a week, North, South, East, West — then it repeats.</p>
-<div class="row"><time datetime="2027-04-02">Fri Apr 2</time><b data-en="North Houston" data-es="Norte de Houston">North Houston</b><span class="pill" data-en="First meal" data-es="Primera comida">First meal</span></div>
-<div class="row"><time datetime="2027-04-09">Fri Apr 9</time><b data-en="South Houston" data-es="Sur de Houston">South Houston</b></div>
-<div class="row"><time datetime="2027-04-16">Fri Apr 16</time><b data-en="East Houston" data-es="Este de Houston">East Houston</b></div>
-<div class="row"><time datetime="2027-04-23">Fri Apr 23</time><b data-en="West Houston" data-es="Oeste de Houston">West Houston</b></div>
-<div class="row"><time datetime="2027-04-30">Fri Apr 30</time><b data-en="North Houston" data-es="Norte de Houston">North Houston</b></div>
-<div class="row"><time datetime="2027-05-07">Fri May 7</time><b data-en="South Houston" data-es="Sur de Houston">South Houston</b></div>
-<div class="row"><time datetime="2027-05-14">Fri May 14</time><b data-en="East Houston" data-es="Este de Houston">East Houston</b></div>
-<div class="row"><time datetime="2027-05-21">Fri May 21</time><b data-en="West Houston" data-es="Oeste de Houston">West Houston</b></div>
+<div class="row"><time datetime="2027-04-02" data-en="Fri Apr 2" data-es="vie 2 abr">Fri Apr 2</time><b data-en="North Houston" data-es="Norte de Houston">North Houston</b><span class="pill" data-en="First meal" data-es="Primera comida">First meal</span></div>
+<div class="row"><time datetime="2027-04-09" data-en="Fri Apr 9" data-es="vie 9 abr">Fri Apr 9</time><b data-en="South Houston" data-es="Sur de Houston">South Houston</b></div>
+<div class="row"><time datetime="2027-04-16" data-en="Fri Apr 16" data-es="vie 16 abr">Fri Apr 16</time><b data-en="East Houston" data-es="Este de Houston">East Houston</b></div>
+<div class="row"><time datetime="2027-04-23" data-en="Fri Apr 23" data-es="vie 23 abr">Fri Apr 23</time><b data-en="West Houston" data-es="Oeste de Houston">West Houston</b></div>
+<div class="row"><time datetime="2027-04-30" data-en="Fri Apr 30" data-es="vie 30 abr">Fri Apr 30</time><b data-en="North Houston" data-es="Norte de Houston">North Houston</b></div>
+<div class="row"><time datetime="2027-05-07" data-en="Fri May 7" data-es="vie 7 may">Fri May 7</time><b data-en="South Houston" data-es="Sur de Houston">South Houston</b></div>
+<div class="row"><time datetime="2027-05-14" data-en="Fri May 14" data-es="vie 14 may">Fri May 14</time><b data-en="East Houston" data-es="Este de Houston">East Houston</b></div>
+<div class="row"><time datetime="2027-05-21" data-en="Fri May 21" data-es="vie 21 may">Fri May 21</time><b data-en="West Houston" data-es="Oeste de Houston">West Houston</b></div>
 <p data-en="After that, the rotation repeats: North, South, East, West." data-es="Después, la rotación se repite: norte, sur, este, oeste.">After that, the rotation repeats: North, South, East, West.</p>
 </div>
 </section>
@@ -135,7 +135,7 @@ var es=false;
 function setLang(l){es=(l==='es');document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=es?el.dataset.es:el.dataset.en});document.getElementById('langBtn').textContent=es?'English':'Español';document.documentElement.lang=es?'es':'en';}
 document.getElementById('langBtn').addEventListener('click',function(){setLang(es?'en':'es')});
 var rf=document.getElementById('remindForm');
-if(rf){rf.addEventListener('submit',function(ev){ev.preventDefault();var n=document.getElementById('remindNote');var nm=document.getElementById('rname').value.trim();var mo=document.getElementById('rmobile').value.trim();if(!nm||!mo){n.hidden=false;n.innerHTML=es?'Añada su nombre y su número de móvil para poder comunicarnos con usted.':'Add your name and mobile number so we can reach you.';return;}n.hidden=false;n.innerHTML='<span class="ok">✓ '+(es?'Gracias':'Thank you')+(nm?', '+nm:'')+'.</span> '+(es?'Esto es una demostración — no se envió nada y no se enviará ningún texto. En el sitio real, recibiría un texto la semana de la comida con el lugar.':'This is a demo — nothing was sent, and no text will be sent. On the real site, you would get a text the week of the meal with the location.');});}
+if(rf){rf.addEventListener('submit',function(ev){ev.preventDefault();var n=document.getElementById('remindNote');var nm=document.getElementById('rname').value.trim();var mo=document.getElementById('rmobile').value.trim();if(!nm||!mo){n.hidden=false;n.dataset.en='Add your name and mobile number so we can reach you.';n.dataset.es='Añada su nombre y su número de móvil para poder comunicarnos con usted.';n.textContent=es?n.dataset.es:n.dataset.en;return;}n.hidden=false;n.dataset.en='✓ Thank you'+(nm?', '+nm:'')+'. This is a demo — nothing was sent, and no text will be sent. On the real site, you would get a text the week of the meal with the location.';n.dataset.es='✓ Gracias'+(nm?', '+nm:'')+'. Esto es una demostración — no se envió nada y no se enviará ningún texto. En el sitio real, recibiría un texto la semana de la comida con el lugar.';n.innerHTML='<span class="ok">✓ '+(es?'Gracias':'Thank you')+(nm?', '+nm:'')+'.</span> '+(es?'Esto es una demostración — no se envió nada y no se enviará ningún texto. En el sitio real, recibiría un texto la semana de la comida con el lugar.':'This is a demo — nothing was sent, and no text will be sent. On the real site, you would get a text the week of the meal with the location.');});}
 </script>
 </body>
 </html>
